@@ -1,5 +1,3 @@
-**Looking for the Emojicode documentation? Visit https://www.emojicode.org.**
-
 ## 0.7
 
 This update will focus on improvements to the s package. Features like these will be considered:
