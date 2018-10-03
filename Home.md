@@ -1,1 +1,1 @@
-Welcome to the emojicode wiki!
+# Looking for the Emojicode documentation? Visit https://www.emojicode.org.
